@@ -1,0 +1,39 @@
+<!--Desenvolver Calculadora de Área Quadrada-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Área Quadrada</title>
+</head>
+
+<body>
+    <h1>Calculadora de Área Quadrada</h1>
+    <label for="lado">Digite o valor do lado do quadrado:</label>
+    <input type="number" id="lado" name="lado">
+    <button onclick="calcularArea()">Calcular Área</button>
+    <div id="resultado"></div>
+
+    <hr>
+    <button onclick="rodarTestes()">Executar Testes Unitários</button>
+    <button onclick="rodarTestesComponent()">Executar Testes Component</button>
+
+    <div id="testes-unitarios"></div>
+    <div id="testes-componentes"></div>
+
+    <script>
+        function calcularArea() {
+            var lado = document.getElementById("lado").value;
+            var area = lado * lado;
+            document.getElementById("resultado").innerText = "A área do quadrado é: " + area;
+        }
+    </script>
+    
+    <script src="testes/unitario.test.js"></script>
+    <script src="testes/component.test.js"></script>
+
+</body>
+
+</html>
