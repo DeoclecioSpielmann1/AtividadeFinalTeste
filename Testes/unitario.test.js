@@ -3,7 +3,7 @@ function calcularArea(lado) {
 }
 
 function exibirResultado(nomeTeste, passou, mensagem) {
-    const container = document.getElementById("testes-unitarios"); // ✅ ID corrigido
+    const container = document.getElementById("testes-unitarios");
 
     const item = document.createElement("div");
     item.style.fontFamily = "monospace";
@@ -16,7 +16,7 @@ function exibirResultado(nomeTeste, passou, mensagem) {
 }
 
 function rodarTestes() {
-    const container = document.getElementById("testes-unitarios"); // ✅ ID corrigido
+    const container = document.getElementById("testes-unitarios");
     container.innerHTML = "<h3 style='font-family:monospace'>🧪 Testes Unitários</h3>";
 
     let totalTestes = 0;

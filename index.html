@@ -29,13 +29,13 @@
 <script>
     // Função para calcular a área do quadrado
     function calcularArea() {
-        const lado = parseFloat(document.getElementById("lado").value);
+        const lado = parseFloat(document.getElementById('lado').value);
         if (isNaN(lado) || lado <= 0) {
-            document.getElementById("resultado").innerText = "Por favor, insira um valor válido para o lado.";
+            document.getElementById("resultado").textContent = "Por favor, insira um valor válido para o lado do quadrado.";
             return;
         }
         const area = lado * lado;
-        document.getElementById("resultado").innerText = `A área do quadrado é: ${area}`;
+        document.getElementById("resultado").textContent = `A área do quadrado é: ${area}`;
     }
 </script>
 
